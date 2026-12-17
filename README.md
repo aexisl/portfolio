@@ -5,8 +5,7 @@ Web development portfolio — custom applications and platforms.
 ## About Me
 After 14 years in property management and real estate, 
 I built a full-stack web platform from scratch. 
-I now build custom web applications and websites 
-for founders and businesses ready to show up online.
+
 
 ---
 
